@@ -1,0 +1,55 @@
+name: lensgo
+description: "LensGo - Offline Object Recognition App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_mlkit_image_labeling: ^0.14.1
+  image_picker: ^1.2.1
+  flutter_tts: ^4.2.3
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  permission_handler: ^11.4.0
+  intl: ^0.20.2
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.13
+  flutter_launcher_icons: ^0.14.3
+  flutter_native_splash: ^2.4.6
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/lensgo_logo.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon/lensgo_logo_foreground.png"
+  min_sdk_android: 21
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/icon/lensgo_logo_splash.png
+  android: true
+  ios: true
+  android_12:
+    color: "#FFFFFF"
+    image: assets/icon/lensgo_logo_splash_android12.png
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/icon/

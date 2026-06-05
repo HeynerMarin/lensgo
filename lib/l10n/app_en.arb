@@ -1,0 +1,27 @@
+{
+  "@@locale": "en",
+  "appTitle": "LensGo",
+  "homeSubtitle": "What object do you want to recognize?",
+  "takePhoto": "Take Photo",
+  "selectGallery": "Select from Gallery",
+  "viewHistory": "View History",
+  "scanningTitle": "Recognizing object",
+  "analyzing": "Analyzing image...",
+  "permissionDenied": "Permission denied. Cannot continue.",
+  "noImageSelected": "No image selected.",
+  "errorModelDownload": "Downloading AI model... Retry in a few seconds.",
+  "errorGeneric": "Could not recognize the object.",
+  "confidenceLabel": "{percent}% confidence",
+  "@confidenceLabel": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "goBack": "Go Back",
+  "historyTitle": "History",
+  "noRecords": "No records yet.",
+  "today": "Today",
+  "yesterday": "Yesterday"
+}
